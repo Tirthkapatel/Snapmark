@@ -1,3 +1,8 @@
 node_modules/
 server/data/
 *.log
+
+# Local secrets — .env.example is the template, real values stay out of git
+.env
+.env.*
+!.env.example
